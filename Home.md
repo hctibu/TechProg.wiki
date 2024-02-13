@@ -1,1 +1,1 @@
-Welcome to the TechProg wiki!
+* [Main](https://github.com/hctibu/TechProg/wiki/Main)
