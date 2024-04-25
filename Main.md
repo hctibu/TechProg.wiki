@@ -22,18 +22,8 @@ main - Ветка стабильных версий и основная ветк
 ### Диаграмма классов
 # для сервера
 
-![](https://github.com/glbzhrnv/Project-221-353/raw/main/doc/img/Server_Class.png)
 
-![](https://github.com/glbzhrnv/Project-221-353/raw/main/doc/img/Server_Exceptions.png)
-
-![](https://github.com/glbzhrnv/Project-221-353/raw/main/doc/img/Server_Migrations.png)
-
-![](https://github.com/glbzhrnv/Project-221-353/raw/main/doc/img/Server_Solvers.png)
 # для клиента 
-
-![](https://github.com/glbzhrnv/Project-221-353/raw/main/doc/img/Client_Class.png)
-
-![](https://github.com/glbzhrnv/Project-221-353/raw/main/doc/img/Client_Exceptions.png)
 
 ### Doxigen
 ### Docker
