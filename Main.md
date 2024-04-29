@@ -19,7 +19,9 @@ main - Ветка стабильных версий и основная ветк
 ### UseCase 
 Как будет работать приложение с точки зрения клиента
 
-<img width="538" alt="Снимок экрана 2024-04-30 в 00 16 12" src="https://github.com/hctibu/TechProg/assets/158510616/7960c3ef-4eff-406b-a8c6-32c0e7f1d1dd">
+![use_case](https://github.com/hctibu/TechProg/assets/158510616/cbf63281-4da6-468e-bedc-5655cb7651dd)
+
+
 
 
 ### Диаграмма классов
