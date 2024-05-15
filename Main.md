@@ -17,7 +17,7 @@
 
 
 ### UseCase 
-<img width="577" alt="Снимок экрана 2024-04-30 в 10 33 08" src="https://github.com/hctibu/TechProg/assets/158510616/8f7e6d47-f19c-4199-a06b-d90c08fc2bfd">
+<img width="428" alt="Снимок экрана 2024-05-15 в 20 57 48" src="https://github.com/hctibu/TechProg/assets/158510616/e428ebe6-607c-429c-a6fe-8d595a91c990">
 
 
 
