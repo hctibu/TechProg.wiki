@@ -27,8 +27,6 @@
 # для сервера
 <img width="797" alt="Снимок экрана 2024-06-09 в 18 39 43" src="https://github.com/hctibu/TechProg/assets/158510616/b03b177d-19a8-4a6d-8d13-a2da09c02c96">
 
-https://github.com/hctibu/TechProg/blob/main/Диаграмма%20без%20названия.drawio
-
 # для клиента 
 
 ### Doxigen
