@@ -28,7 +28,7 @@
 <img width="797" alt="Снимок экрана 2024-06-09 в 18 39 43" src="https://github.com/hctibu/TechProg/assets/158510616/b03b177d-19a8-4a6d-8d13-a2da09c02c96">
 
 # для клиента 
-<img width="756" alt="Снимок экрана 2024-06-09 в 19 27 00" src="https://github.com/hctibu/TechProg/assets/158510616/8b7f89c2-394d-4f11-806c-d5517cb01d07">
+<img width="629" alt="Снимок экрана 2024-06-09 в 19 36 35" src="https://github.com/hctibu/TechProg/assets/158510616/0dabed6e-c21a-4799-8838-2c076c5c05c5">
 
 
 
